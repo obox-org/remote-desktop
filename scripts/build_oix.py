@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST_DIR = ROOT / "dist-oix"
-INCLUDE_FILES = ["manifest.json", "index.html"]
+INCLUDE_FILES = ["manifest.json", "extensions.js", "index.html"]
 INCLUDE_DIRS = ["i18n"]
 
 

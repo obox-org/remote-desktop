@@ -4,10 +4,13 @@
   "author": "chenzhi",
   "publisher": "chenzhi",
   "version": "1.0.0",
-  "platforms": ["win32"],
+  "platforms": [
+    "win32"
+  ],
   "description": "%ext.description%",
   "icon": "Monitor",
   "category": "utilities",
+  "main": "extensions.js",
   "contributes": {
     "apps": [
       {
@@ -16,7 +19,10 @@
         "shortDescription": "%app.shortDescription%",
         "icon": "Monitor",
         "defaultLaunchMode": "window",
-        "defaultSize": { "width": 1060, "height": 700 },
+        "defaultSize": {
+          "width": 1060,
+          "height": 700
+        },
         "entry": "index.html"
       }
     ]
